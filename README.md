@@ -2,9 +2,6 @@
 
 This repository contains solutions for two AI Engineering problems using **Python**, **FastAPI**, **Streamlit**, **Google Gemini**, **OpenAI**, and **ChromaDB**.
 
-
-
-
 ## 📂 Projects
 
 ### 📌 Problem 1 – Cost-Efficient RAG
